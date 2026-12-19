@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Книжковий Рай</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Головна секція -->
+    <main class="section-main">
+        <img src="img/logo.png" alt="Логотип Книжковий Рай" class="section-main-logo">
+        <h1 class="section-main-title">Книжковий Рай</h1>
+        <h2 class="section-main-subtitle">
+            Відкрий для себе наступну чудову книгу
+        </h2>
+        <a href="#about" class="section-main-button">
+            Дізнатися більше
+        </a>
+    </main>
+    <!-- Секція про бібліотеку -->
+    <section class="second-section" id="about">
+        <img src="img/library.jpg" alt="Затишна бібліотека" class="second-section-img">
+        <div class="second-section-info">
+            <h3 class="section-subtitle">
+                ЛАСКАВО ПРОСИМО ДО КНИЖКОВОГО РАЮ
+            </h3>
+            <h3 class="section-title">
+                Про нашу бібліотеку
+            </h3>
+            <p class="second-section-text">
+                Ласкаво просимо до нашої бібліотеки, де ви знайдете
+                широкий вибір книг для будь-якого віку та вподобань.
+                Приходьте та насолоджуйтеся читанням у затишній атмосфері.
+            </p>
+            <p class="second-section-name">
+                <span class="second-section-name2">ІВАН ІВАНЕНКО</span>
+                - Засновник Книжкового Раю
+            </p>
+        </div>
+    </section>
+    <!-- Секція рекомендованих книг -->
+    <section class="third-section">
+        <h3 class="section-subtitle">РЕКОМЕНДОВАНІ КНИГИ</h3>
+        <h3 class="section-title">Наша колекція</h3>
+        <div class="third-section-books">
+            <div class="third-section-book">
+                <img src="img/book1.jpg" alt="Гаррі Поттер" class="book-img">
+                <h4 class="book-title">Гаррі Поттер</h4>
+                <p class="book-author">Джоан Роулінг</p>
+                <p class="book-price">350 грн</p>
+            </div>
+            <div class="third-section-book">
+                <img src="img/book2.jpg" alt="Маленький принц" class="book-img">
+                <h4 class="book-title">Маленький принц</h4>
+                <p class="book-author">Антуан де Сент-Екзюпері</p>
+                <p class="book-price">250 грн</p>
+            </div>
+            <div class="third-section-book">
+                <img src="img/book3.jpg" alt="Аліса в Країні Див" class="book-img">
+                <h4 class="book-title">Аліса в Країні Див</h4>
+                <p class="book-author">Льюїс Керрол</p>
+                <p class="book-price">280 грн</p>
+            </div>
+            <div class="third-section-book">
+                <img src="img/book4.jpg" alt="Кобзар" class="book-img">
+                <h4 class="book-title">Кобзар</h4>
+                <p class="book-author">Тарас Шевченко</p>
+                <p class="book-price">300 грн</p>
+            </div>
+        </div>
+    </section>
+    <!-- Футер -->
+    <footer class="footer">
+        <h3 class="section-subtitle">КНИЖКОВИЙ РАЙ</h3>
+        <h3 class="section-title footer-title">
+            Приєднуйтесь до нашої спільноти
+        </h3>
+        <p class="footer-text">
+            <span class="footer-text-main">
+                Підпишіться на нашу розсилку, щоб отримувати останні
+                новини про новинки, ексклюзивні пропозиції та багато іншого.
+            </span>
+            <br>
+            Для запитів, будь ласка, зв'яжіться з нами за номером
+            (+380) 123-456-789
+        </p>
+        <form class="footer-form">
+            <p class="form-title">Ім’я</p>
+            <input type="text" class="form-input"
+                   placeholder="Введіть ваше ім’я" required>
+            <p class="form-title">Електронна пошта</p>
+            <input type="email" class="form-input"
+                   placeholder="Введіть електронну пошту" required>
+            <p class="form-title">Телефон</p>
+            <input type="tel" class="form-input"
+                   placeholder="Введіть номер телефону">
+            <button type="submit" class="footer-button">
+                Підписатися
+            </button>
+        </form>
+    </footer>
+</body>
+</html>
